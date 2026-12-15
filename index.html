@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Рустем Абузаров — студент 4 курса · AI / Product</title>
+  <meta name="description" content="Персональная страница-визитка Рустема Абузарова: студент 4 курса колледжа (поступил в 2023), вектор развития — нейросети и продакт-менеджмент.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= ШАПКА ================= -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#hero" class="nav__logo">РУСТЕМ АБУЗАРОВ</a>
+
+      <ul class="nav__list">
+        <li><a href="#about"    class="nav__link">О себе</a></li>
+        <li><a href="#path"     class="nav__link">Обучение</a></li>
+        <li><a href="#focus"    class="nav__link">Вектор</a></li>
+        <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        <li><a href="#skills" class="nav__link">Навыки</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO (как на Meltony) ================= -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <p class="hero__eyebrow">Студент 4 курса колледжа · с 2023 года</p>
+        <h1 id="hero-title" class="hero__title">РУСТЕМ АБУЗАРОВ</h1>
+        <p class="hero__subtitle">
+          Учусь на разработчика и двигаюсь в сторону продакт-менеджмента и нейросетей
+        </p>
+
+        <div class="hero__actions">
+          <a href="#about"    class="btn">О себе</a>
+          <a href="#contacts" class="btn">Связаться</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ТРИ ПЛЮСА / ОРИЕНТИРЫ (как 3 колонки Meltony) ================= -->
+    <section class="features" aria-label="Ключевые ориентиры">
+      <ul class="features__list">
+        <li class="feature">
+          <span class="feature__icon" aria-hidden="true">◫</span>
+          <h2 class="feature__title">Обучение</h2>
+          <p class="feature__text">4 курс колледжа, поступил в 2023 году на направление, связанное с разработкой ПО.</p>
+        </li>
+        <li class="feature">
+          <span class="feature__icon" aria-hidden="true">◇</span>
+          <h2 class="feature__title">Вектор</h2>
+          <p class="feature__text">Мне интересен продукт целиком: от идеи и гипотез до релиза и метрик.</p>
+        </li>
+        <li class="feature">
+          <span class="feature__icon" aria-hidden="true">✦</span>
+          <h2 class="feature__title">Нейросети</h2>
+          <p class="feature__text">Хочу разбираться в LLM, промпт-инжиниринге и встраивании ИИ в реальные продукты.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= О СЕБЕ (текст + фото, как WE WORK HARD) ================= -->
+         <!-- ================= НАВЫКИ ================= -->
+    <section id="skills" class="section section--alt" aria-labelledby="skills-title">
+      <p class="eyebrow">Навыки</p>
+      <h2 id="skills-title" class="section__title">ЧЕМ Я ВЛАДЕЮ</h2>
+
+      <div class="skills">
+        <article class="skill-group">
+          <h3 class="skill-group__title">Разработка</h3>
+          <ul class="skill-group__list">
+            <li>HTML5 и семантика</li>
+            <li>CSS3: Flexbox, Grid</li>
+            <li>Основы JavaScript</li>
+            <li>Git и GitHub</li>
+          </ul>
+        </article>
+
+        <article class="skill-group">
+          <h3 class="skill-group__title">Инструменты</h3>
+          <ul class="skill-group__list">
+            <li>VS Code</li>
+            <li>Работа с терминалом</li>
+            <li>GitHub Pages</li>
+          </ul>
+        </article>
+
+        <article class="skill-group">
+          <h3 class="skill-group__title">Soft skills</h3>
+          <ul class="skill-group__list">
+            <li>Постановка задач</li>
+            <li>Работа в команде</li>
+            <li>Внимание к деталям</li>
+            <li>Быстрое обучение</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="about">
+        <div class="about__text">
+          <p class="eyebrow">О себе</p>
+          <h2 id="about-title" class="section__title">КОРОТКО О ГЛАВНОМ</h2>
+
+          <p class="section__text">
+            Я студент четвёртого курса колледжа, поступил в 2023 году на направление, связанное
+            с разработкой программного обеспечения. За это время понял, что мне интересен не только
+            сам код, но и то, какую задачу он решает для человека. Поэтому сейчас я примеряю на себя
+            две роли: продакт-менеджера, который ведёт продукт от идеи до релиза, и специалиста
+            по нейросетям, который умеет работать с современными LLM и промптами. В перспективе
+            хочу строить карьеру именно на стыке продукта и искусственного интеллекта.
+          </p>
+
+          <a href="#contacts" class="btn btn--outline">Связаться со мной</a>
+        </div>
+
+        <figure class="about__media">
+          <img src="images/image.jpg"
+               alt="Портрет Рустема Абузарова: молодой человек, спокойный взгляд, светлый нейтральный фон"
+               class="about__avatar" width="420" height="520">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= ОБУЧЕНИЕ (таймлайн) ================= -->
+    <section id="path" class="section section--alt" aria-labelledby="path-title">
+      <p class="eyebrow">Обучение</p>
+      <h2 id="path-title" class="section__title">МОЙ МАРШРУТ</h2>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <span class="timeline__year">2023</span>
+          <div class="timeline__body">
+            <h3 class="timeline__title">Поступление в колледж</h3>
+            <p class="timeline__text">Начало обучения на направлении, связанном с разработкой ПО.</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__year">2024–2025</span>
+          <div class="timeline__body">
+            <h3 class="timeline__title">Погружение в разработку</h3>
+            <p class="timeline__text">Изучаю полный цикл: от интерфейсов и вёрстки до серверной логики.</p>
+          </div>
+        </li>
+        <li class="timeline__item timeline__item--now">
+          <span class="timeline__year">Сейчас</span>
+          <div class="timeline__body">
+            <h3 class="timeline__title">4 курс</h3>
+            <p class="timeline__text">Определяюсь с профессиональным вектором: продукт и нейросети.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= ВЕКТОР (2 карточки) ================= -->
+    <section id="focus" class="section" aria-labelledby="focus-title">
+      <p class="eyebrow">Вектор</p>
+      <h2 id="focus-title" class="section__title">КУДА Я ДВИГАЮСЬ</h2>
+
+      <div class="cards">
+        <article class="card">
+          <span class="card__num">01</span>
+          <h3 class="card__title">Продакт-менеджмент</h3>
+          <p class="card__text">
+            Интересно собирать продукт целиком: понимать пользователя, формулировать гипотезы
+            и связывать разработку с бизнес-целями.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="card__num">02</span>
+          <h3 class="card__title">Нейросети и AI</h3>
+          <p class="card__text">
+            Хочу разбираться в больших языковых моделях, промпт-инжиниринге и в том, как ИИ
+            встраивается в реальные продукты.
+          </p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= КОНТАКТЫ ================= -->
+  <footer id="contacts" class="footer" aria-labelledby="contacts-title">
+    <p class="eyebrow">Контакты</p>
+    <h2 id="contacts-title" class="footer__title">ДАВАЙТЕ НА СВЯЗИ</h2>
+
+    <ul class="contacts">
+      <li>
+        <a class="contacts__link" href="mailto:arf230207@gmail.com">
+          <span>Email</span> arf230207@gmail.com
+        </a>
+      </li>
+      <li>
+        <a class="contacts__link" href="https://github.com/Rust-Universite-of-369-forever" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span> Rust-Universite-of-369-forever
+        </a>
+      </li>
+      <li>
+        <a class="contacts__link" href="https://t.me/Nikhdh" target="_blank" rel="noopener noreferrer">
+          <span>Telegram</span> @Nikhdh
+        </a>
+      </li>
+    </ul>
+
+    <p class="footer__copy">© 2026 Рустем Абузаров</p>
+  </footer>
+
+  <a href="#hero" class="to-top" aria-label="Наверх">↑</a>
+
+</body>
+</html>
