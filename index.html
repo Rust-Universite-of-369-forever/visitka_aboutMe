@@ -9,24 +9,24 @@
 </head>
 <body>
 
-  <!-- ================= ШАПКА ================= -->
+  <!-- ================= НАВИГАЦИЯ ================= -->
   <header class="site-header">
     <nav class="nav" aria-label="Основная навигация">
       <a href="#hero" class="nav__logo">РУСТЕМ АБУЗАРОВ</a>
 
       <ul class="nav__list">
         <li><a href="#about"    class="nav__link">О себе</a></li>
+        <li><a href="#skills"   class="nav__link">Навыки</a></li>
         <li><a href="#path"     class="nav__link">Обучение</a></li>
         <li><a href="#focus"    class="nav__link">Вектор</a></li>
         <li><a href="#contacts" class="nav__link">Контакты</a></li>
-        <li><a href="#skills" class="nav__link">Навыки</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
 
-    <!-- ================= HERO (как на Meltony) ================= -->
+    <!-- ================= HERO ================= -->
     <section id="hero" class="hero" aria-labelledby="hero-title">
       <div class="hero__inner">
         <p class="hero__eyebrow">Студент 4 курса колледжа · с 2023 года</p>
@@ -42,29 +42,34 @@
       </div>
     </section>
 
-    <!-- ================= ТРИ ПЛЮСА / ОРИЕНТИРЫ (как 3 колонки Meltony) ================= -->
-    <section class="features" aria-label="Ключевые ориентиры">
-      <ul class="features__list">
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">◫</span>
-          <h2 class="feature__title">Обучение</h2>
-          <p class="feature__text">4 курс колледжа, поступил в 2023 году на направление, связанное с разработкой ПО.</p>
-        </li>
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">◇</span>
-          <h2 class="feature__title">Вектор</h2>
-          <p class="feature__text">Мне интересен продукт целиком: от идеи и гипотез до релиза и метрик.</p>
-        </li>
-        <li class="feature">
-          <span class="feature__icon" aria-hidden="true">✦</span>
-          <h2 class="feature__title">Нейросети</h2>
-          <p class="feature__text">Хочу разбираться в LLM, промпт-инжиниринге и встраивании ИИ в реальные продукты.</p>
-        </li>
-      </ul>
+    <!-- ================= О СЕБЕ ================= -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="about">
+        <div class="about__text">
+          <p class="eyebrow">О себе</p>
+          <h2 id="about-title" class="section__title">КОРОТКО О ГЛАВНОМ</h2>
+
+          <p class="section__text">
+            Я студент четвёртого курса колледжа, поступил в 2023 году на направление, связанное
+            с разработкой программного обеспечения. За это время понял, что мне интересен не только
+            сам код, но и то, какую задачу он решает для человека. Поэтому сейчас я примеряю на себя
+            две роли: продакт-менеджера, который ведёт продукт от идеи до релиза, и специалиста
+            по нейросетям, который умеет работать с современными LLM и промптами. В перспективе
+            хочу строить карьеру именно на стыке продукта и искусственного интеллекта.
+          </p>
+
+          <a href="#contacts" class="btn btn--outline">Связаться со мной</a>
+        </div>
+
+        <figure class="about__media">
+          <img src="image.jpg"
+               alt="Портрет Рустема Абузарова: молодой человек в серой кофте держит телефон, фотография сделана в зеркале"
+               class="about__avatar" width="420" height="520">
+        </figure>
+      </div>
     </section>
 
-    <!-- ================= О СЕБЕ (текст + фото, как WE WORK HARD) ================= -->
-         <!-- ================= НАВЫКИ ================= -->
+    <!-- ================= НАВЫКИ ================= -->
     <section id="skills" class="section section--alt" aria-labelledby="skills-title">
       <p class="eyebrow">Навыки</p>
       <h2 id="skills-title" class="section__title">ЧЕМ Я ВЛАДЕЮ</h2>
@@ -101,34 +106,8 @@
       </div>
     </section>
 
-    <section id="about" class="section" aria-labelledby="about-title">
-      <div class="about">
-        <div class="about__text">
-          <p class="eyebrow">О себе</p>
-          <h2 id="about-title" class="section__title">КОРОТКО О ГЛАВНОМ</h2>
-
-          <p class="section__text">
-            Я студент четвёртого курса колледжа, поступил в 2023 году на направление, связанное
-            с разработкой программного обеспечения. За это время понял, что мне интересен не только
-            сам код, но и то, какую задачу он решает для человека. Поэтому сейчас я примеряю на себя
-            две роли: продакт-менеджера, который ведёт продукт от идеи до релиза, и специалиста
-            по нейросетям, который умеет работать с современными LLM и промптами. В перспективе
-            хочу строить карьеру именно на стыке продукта и искусственного интеллекта.
-          </p>
-
-          <a href="#contacts" class="btn btn--outline">Связаться со мной</a>
-        </div>
-
-        <figure class="about__media">
-          <img src="image.jpg"
-               alt="Мой портрет"
-               class="about__avatar" width="420" height="520">
-        </figure>
-      </div>
-    </section>
-
-    <!-- ================= ОБУЧЕНИЕ (таймлайн) ================= -->
-    <section id="path" class="section section--alt" aria-labelledby="path-title">
+    <!-- ================= ОБУЧЕНИЕ (ТАЙМЛАЙН) ================= -->
+    <section id="path" class="section" aria-labelledby="path-title">
       <p class="eyebrow">Обучение</p>
       <h2 id="path-title" class="section__title">МОЙ МАРШРУТ</h2>
 
@@ -157,8 +136,8 @@
       </ol>
     </section>
 
-    <!-- ================= ВЕКТОР (2 карточки) ================= -->
-    <section id="focus" class="section" aria-labelledby="focus-title">
+    <!-- ================= ВЕКТОР ================= -->
+    <section id="focus" class="section section--alt" aria-labelledby="focus-title">
       <p class="eyebrow">Вектор</p>
       <h2 id="focus-title" class="section__title">КУДА Я ДВИГАЮСЬ</h2>
 
