@@ -18,6 +18,7 @@
         <li><a href="#about"    class="nav__link">О себе</a></li>
         <li><a href="#skills"   class="nav__link">Навыки</a></li>
         <li><a href="#path"     class="nav__link">Обучение</a></li>
+        <li><a href="#projects" class="nav__link">Проекты</a></li>
         <li><a href="#focus"    class="nav__link">Вектор</a></li>
         <li><a href="#contacts" class="nav__link">Контакты</a></li>
       </ul>
@@ -32,7 +33,9 @@
         <p class="hero__eyebrow">Студент 4 курса колледжа · с 2023 года</p>
         <h1 id="hero-title" class="hero__title">РУСТЕМ АБУЗАРОВ</h1>
 
+        <p class="hero__description">Разработка цифровых продуктов · Product Management · AI</p>
         <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">МОИ ПРОЕКТЫ</a>
           <a href="#about"    class="btn">О СЕБЕ</a>
           <a href="#contacts" class="btn">СВЯЗАТЬСЯ</a>
         </div>
@@ -50,7 +53,9 @@
             Я студент четвёртого курса колледжа, поступил в 2023 году на направление, связанное
             с разработкой программного обеспечения. Учусь на разработчика и двигаюсь в сторону
             продакт-менеджмента и нейросетей: мне интересен не только сам код, но и то, какую
-            задачу он решает для человека. Поэтому сейчас я примеряю на себя две роли:
+            задачу он решает для человека. </p>
+          <p class="section__text">
+            Поэтому сейчас я примеряю на себя две роли:
             продакт-менеджера, который ведёт продукт от идеи до релиза, и специалиста
             по нейросетям, который умеет работать с современными LLM и промптами. В перспективе
             хочу строить карьеру именно на стыке продукта и искусственного интеллекта.
@@ -60,7 +65,7 @@
         </div>
 
         <figure class="about__media">
-          <img src="img.jpg"
+          <img src="image.jpg"
                alt="Портрет Рустема Абузарова: молодой человек в серой кофте держит телефон, фотография сделана в зеркале"
                class="about__avatar" width="420" height="520">
         </figure>
@@ -72,35 +77,56 @@
       <p class="eyebrow">Навыки</p>
       <h2 id="skills-title" class="section__title">ЧЕМ Я ВЛАДЕЮ</h2>
 
-      <div class="skills">
-        <article class="skill-group">
-          <h3 class="skill-group__title">Разработка</h3>
-          <ul class="skill-group__list">
-            <li>HTML5 и семантика</li>
-            <li>CSS3: Flexbox, Grid</li>
-            <li>Основы JavaScript</li>
-            <li>Git и GitHub</li>
-          </ul>
-        </article>
-
-        <article class="skill-group">
-          <h3 class="skill-group__title">Инструменты</h3>
-          <ul class="skill-group__list">
-            <li>VS Code</li>
-            <li>Работа с терминалом</li>
-            <li>GitHub Pages</li>
-          </ul>
-        </article>
-
-        <article class="skill-group">
-          <h3 class="skill-group__title">Soft skills</h3>
-          <ul class="skill-group__list">
-            <li>Постановка задач</li>
-            <li>Работа в команде</li>
-            <li>Внимание к деталям</li>
-            <li>Быстрое обучение</li>
-          </ul>
-        </article>
+      <p class="skills-hint">Наведите на карточку или нажмите, чтобы узнать подробнее.</p>
+      <div class="skills skills--flip">
+        <details class="flip-card">
+          <summary class="flip-card__summary">
+            <span class="flip-card__inner">
+              <span class="flip-card__front"><span class="flip-card__category">Разработка</span><strong>HTML5</strong><span class="flip-card__hint">Подробнее ↻</span></span>
+              <span class="flip-card__back"><strong>HTML5</strong><span>Семантическая разметка, структура страниц, формы и основы доступности.</span><span class="flip-card__hint">↻ Назад</span></span>
+            </span>
+          </summary>
+        </details>
+        <details class="flip-card">
+          <summary class="flip-card__summary">
+            <span class="flip-card__inner">
+              <span class="flip-card__front"><span class="flip-card__category">Разработка</span><strong>CSS3</strong><span class="flip-card__hint">Подробнее ↻</span></span>
+              <span class="flip-card__back"><strong>CSS3</strong><span>Адаптивная вёрстка, Flexbox, Grid, медиа-запросы и CSS-анимации.</span><span class="flip-card__hint">↻ Назад</span></span>
+            </span>
+          </summary>
+        </details>
+        <details class="flip-card">
+          <summary class="flip-card__summary">
+            <span class="flip-card__inner">
+              <span class="flip-card__front"><span class="flip-card__category">Разработка</span><strong>JavaScript</strong><span class="flip-card__hint">Подробнее ↻</span></span>
+              <span class="flip-card__back"><strong>JavaScript</strong><span>Основы языка, работа с DOM и обработка событий.</span><span class="flip-card__hint">↻ Назад</span></span>
+            </span>
+          </summary>
+        </details>
+        <details class="flip-card">
+          <summary class="flip-card__summary">
+            <span class="flip-card__inner">
+              <span class="flip-card__front"><span class="flip-card__category">Инструменты</span><strong>Git / GitHub</strong><span class="flip-card__hint">Подробнее ↻</span></span>
+              <span class="flip-card__back"><strong>Git / GitHub</strong><span>Контроль версий, работа с репозиториями и публикация на GitHub Pages.</span><span class="flip-card__hint">↻ Назад</span></span>
+            </span>
+          </summary>
+        </details>
+        <details class="flip-card">
+          <summary class="flip-card__summary">
+            <span class="flip-card__inner">
+              <span class="flip-card__front"><span class="flip-card__category">Разработка</span><strong>C# / ASP.NET</strong><span class="flip-card__hint">Подробнее ↻</span></span>
+              <span class="flip-card__back"><strong>C# / ASP.NET</strong><span>Изучаю серверную разработку и создаю API в проекте CinemaBooking.</span><span class="flip-card__hint">↻ Назад</span></span>
+            </span>
+          </summary>
+        </details>
+        <details class="flip-card">
+          <summary class="flip-card__summary">
+            <span class="flip-card__inner">
+              <span class="flip-card__front"><span class="flip-card__category">Soft skills</span><strong>Работа в команде</strong><span class="flip-card__hint">Подробнее ↻</span></span>
+              <span class="flip-card__back"><strong>Работа в команде</strong><span>Постановка задач, внимание к деталям и быстрое обучение.</span><span class="flip-card__hint">↻ Назад</span></span>
+            </span>
+          </summary>
+        </details>
       </div>
     </section>
 
@@ -149,6 +175,39 @@
           </div>
         </li>
       </ol>
+    </section>
+
+    <!-- ================= ПРОЕКТЫ ================= -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <p class="eyebrow">Портфолио</p>
+      <h2 id="projects-title" class="section__title">МОИ ПРОЕКТЫ</h2>
+      <div class="projects">
+        <article class="project-card">
+          <!-- Замените заглушку на <img src="images/vector.jpg" alt="Интерфейс Vector"> -->
+          <div class="project-card__preview">VECTOR</div>
+          <div class="project-card__body">
+            <h3>Vector</h3>
+            <p>Приложение для саморазвития, заметок и отслеживания личного прогресса.</p>
+            <a class="project-card__link" href="https://github.com/Rust-Universite-of-369-forever/Vector" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <!-- Замените заглушку на <img src="images/cinema.jpg" alt="Интерфейс CinemaBooking"> -->
+          <div class="project-card__preview">CINEMA</div>
+          <div class="project-card__body">
+            <h3>CinemaBooking</h3>
+            <p>Система бронирования мест на киносеансы. ASP.NET Core, React и EF Core.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <!-- Замените заглушку на <img src="images/dealpulse.jpg" alt="Интерфейс Пульс сделки"> -->
+          <div class="project-card__preview">DEALPULSE</div>
+          <div class="project-card__body">
+            <h3>Пульс сделки</h3>
+            <p>Приложение для работы с процессами продаж в Битрикс24.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
     <!-- ================= ВЕКТОР ================= -->
